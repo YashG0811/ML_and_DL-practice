@@ -27,5 +27,5 @@ The model demonstrates excellent generalization with minimal variance between tr
 
 ## Files in this Folder
 * `CIFAR10_VGG16.ipynb`: Complete documented pipeline from data loading to fine-tuning.
-* `cifar10_vgg_model.keras`: Pre-trained weights due to large size, hosted externally. [Click Here](../models/README.md).
+* `cifar10_vgg_model.keras`: Pre-trained weights due to large size, hosted externally. [Click Here](../dl_models/README.md).
  
